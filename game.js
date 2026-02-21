@@ -14,7 +14,7 @@ canvas.height = ROWS * TILE;
 
 const GRAVITY = 0.6;
 const JUMP_FORCE = -12;
-const MOVE_SPEED = 4;
+const MOVE_SPEED = 2.5;
 const MAX_FALL = 12;
 const WALL_JUMP_FORCE_X = 8;
 const WALL_JUMP_FORCE_Y = -11;
